@@ -12,7 +12,7 @@
     "create-admin-permissions": "node scripts/createAdminPermissions.js"
   },
   "dependencies": {
-    "archiver": "^7.0.1",
+    "archiver": "^8.0.0",
     "axios": "^1.12.2",
     "bcryptjs": "^2.4.3",
     "cloudinary": "^1.37.2",
@@ -44,6 +44,6 @@
     "speakeasy": "^2.0.0"
   },
   "devDependencies": {
-    "nodemon": "^2.0.22"
+    "nodemon": "^3.1.14"
   }
 }
